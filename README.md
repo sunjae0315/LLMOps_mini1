@@ -64,7 +64,7 @@ Colab 런타임에서 필요한 패키지를 자동 설치하도록 구성되어
 
 ### 코드 워크플로우
 <img width="1800" height="1440" alt="workflow-overview" src="https://github.com/user-attachments/assets/92a7774f-073a-4255-9be6-b76fbaa60246" />
-
+<img width="1800" height="1800" alt="tool-map-18" src="https://github.com/user-attachments/assets/b9a511db-4b90-400b-bb25-68cf600b0f41" />
 
 ## 4. 소스 코드
 
